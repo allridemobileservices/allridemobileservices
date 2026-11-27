@@ -48,6 +48,8 @@ var D={
 "Lisdany T. · Google review": "Lisdany T. · Reseña de Google",
 "Claudia M. G. · Google review": "Claudia M. G. · Reseña de Google",
 "Claudia G. · Google review": "Claudia G. · Reseña de Google",
+"\"They explained everything clearly and professionally. I finally feel like I know the real condition of my QX50.\"": "\"Me explicaron todo con claridad y profesionalismo. Por fin siento que conozco el estado real de mi QX50.\"",
+"Pedro · Google review": "Pedro · Reseña de Google",
 "Customer Name, City": "Nombre del Cliente, Ciudad",
 "⭐ Leave Us a Review": "⭐ Déjanos tu reseña",
 "Name": "Nombre",
